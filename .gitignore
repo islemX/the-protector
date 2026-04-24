@@ -1,0 +1,11 @@
+*.o
+*.obj
+*.exe
+prog
+perso
+perso2
+html/
+latex/
+Doxyfile.bak
+.DS_Store
+Thumbs.db
